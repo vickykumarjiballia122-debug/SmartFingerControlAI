@@ -1,0 +1,1 @@
+MediaPipe hand_landmarker.task is not bundled. Download it from Google's official MediaPipe documentation/model page and review the applicable model terms before redistribution.

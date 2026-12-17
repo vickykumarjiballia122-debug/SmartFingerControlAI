@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Smart Finger Control AI</string>
+    <string name="accessibility_description">Performs user-selected phone navigation gestures when gesture control is enabled.</string>
+</resources>
